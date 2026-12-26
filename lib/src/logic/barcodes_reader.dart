@@ -4,7 +4,7 @@ part of 'zxing.dart';
 Future<Codes> zxingReadBarcodesImagePathString(
   String path,
   DecodeParams params,
-) => zxingReadBarcodesImagePath(XFile(path), params);
+) => zxingReadBarcodesImagePath(FileSystemXFile(path), params);
 
 /// Reads barcodes from XFile image path
 Future<Codes> zxingReadBarcodesImagePath(

@@ -50,7 +50,7 @@ extension CodeExt on CodeResult {
 }
 
 extension EncodeExt on EncodeResult {
-  Encode toEncode(final String text) => Encode(
+  Encode toEncode(String text) => Encode(
     isValid,
     format,
     text,
